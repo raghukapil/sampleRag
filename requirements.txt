@@ -1,0 +1,7 @@
+langchain-ollama
+langchain-core
+langchain_chroma
+flask
+flask-cors
+pandas
+pdfplumber
